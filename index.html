@@ -97,15 +97,13 @@
     /* About */
     .about { padding-top: 0; }
     .about-card {
-      display: grid; grid-template-columns: 180px 1fr; gap: 40px; align-items: center;
+      display: grid; grid-template-columns: 220px 1fr; gap: 40px; align-items: center;
       max-width: 880px; margin: 0 auto; padding: 40px;
       border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg);
     }
     .about-photo {
-      width: 180px; height: 180px; border-radius: 50%; object-fit: cover;
-      display: grid; place-items: center;
-      background: linear-gradient(135deg, var(--accent), #7a96ff);
-      color: #fff; font-size: 4.5rem; font-weight: 800; letter-spacing: -.03em;
+      width: 220px; height: 220px; border-radius: 16px; object-fit: cover; display: block;
+      background: var(--bg-alt);
     }
     .about-text .eyebrow { margin-bottom: 12px; }
     .about-text h2 { font-size: clamp(1.6rem, 3vw, 2.1rem); letter-spacing: -.02em; margin-bottom: 12px; }
@@ -162,7 +160,7 @@
     @media (max-width: 860px) {
       .grid-3 { grid-template-columns: 1fr; }
       .about-card { grid-template-columns: 1fr; text-align: center; padding: 28px 20px; gap: 20px; justify-items: center; }
-      .about-photo { width: 120px; height: 120px; font-size: 3rem; }
+      .about-photo { width: 200px; height: 200px; }
       .about-actions { justify-content: center; }
       .grid-2 { grid-template-columns: 1fr; }
       .nav-links a:not(.btn) { display: none; }
@@ -207,9 +205,8 @@
   <section id="about" class="about">
     <div class="container">
       <div class="about-card">
-        <!-- To use a photo instead of the "K": add photo.jpg to the repo and replace this div with
-             <img class="about-photo" src="photo.jpg" alt="Kav"> -->
-        <div class="about-photo" aria-hidden="true">K</div>
+        <!-- To change the photo, replace kav.jpg in the repo (a square photo works best). -->
+        <img class="about-photo" src="kav.jpg" alt="Kav standing next to a scooter by a rice field" width="220" height="220">
         <div class="about-text">
           <span class="eyebrow">Who I am</span>
           <h2>Hey, I'm Kav.</h2>
